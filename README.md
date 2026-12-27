@@ -1,8 +1,29 @@
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="SmartCSE screenshots">
+
 # SmartCSE
 
-SmartCSE: academic management for a CSE department, covering attendance, results, routines, classrooms and notices. Built with Next.js.
+**Attendance, results, routines, classrooms and notices for a CSE department**
 
-**Live:** https://smart-cse-seven.vercel.app
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary">
+<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion">
+
+<a href="https://smart-cse-seven.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/imamhossenbu/smart-cse-backend"><b>smart-cse-backend</b></a>
+
+</div>
+
+---
+
+## Screenshots
+
+<img src="docs/images/screen-1.webp" width="100%" alt="What students and teachers get">
+
+<sub>What students and teachers get</sub>
 
 ## Features
 
